@@ -1,0 +1,14 @@
+# Blender
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Render output
+/render/
+*.png
+*.exr
