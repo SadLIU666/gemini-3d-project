@@ -1,5 +1,10 @@
 # Gemini 3D Diorama Project
 
+> [![在线查看效果](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%9F%A5%E7%9C%8B%E6%95%88%E6%9E%9C-Gemini%20Share-7c3aed?style=for-the-badge)](https://share.gemini.google/xuurJM5F49IS)
+>
+> 说明：这是 Blender Python 脚本项目，不是网页，因此**没有可嵌入的网页预览**。
+> 上面的「在线查看效果」是 Gemini 原始分享页，可在线看到这个 3D 场景；本地生成方式见下文。
+
 一个由 Gemini 生成的 Blender 程序化 3D 场景脚本：破败双层建筑、巨型榕树、水池、黄色小车、电线挂藤、发光孢子与等轴测长焦相机。
 
 原始分享链接：<https://share.gemini.google/xuurJM5F49IS>
